@@ -34,7 +34,7 @@ export default function Register() {
 
     try {
       const res = await axios.post(
-        'https://multi-level-referral-and-earning-system-geln.onrender.com/api/auth/register',
+        'http://localhost:5000/api/auth/register',
         form
       );
       

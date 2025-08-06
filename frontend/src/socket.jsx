@@ -1,8 +1,7 @@
  
 import { io } from 'socket.io-client';
-
-const socket = io('https://multi-level-referral-and-earning-system-geln.onrender.com', {
-  autoConnect: false, 
+const socket = io('http://localhost:5000', {
+  autoConnect: false,
   transports: ['websocket'],
 });
 
